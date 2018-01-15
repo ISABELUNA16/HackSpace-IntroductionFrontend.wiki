@@ -1,8 +1,8 @@
-# Selectores
+# 1. Selectores
 
 Los selectores, como se mencionó anteriormente, indican a qué elementos HTML se le está aplicando estilo. Es importante comprender completamente cómo usar los selectores y cómo se pueden aprovechar. El primer paso es familiarizarse con los diferentes tipos de selectores. Comenzaremos con los selectores más comunes: tipo , clase y selectores de ID .
 
-## Selectores de Tipo
+## 1.1 Selectores de Tipo
 
 Los selectores de tipo seleccionan elementos basados en su nombre. Por ejemplo, si deseamos dirigirnos a todos los elementos `<div>` usaríamos un selector de tipo de div. El siguiente código muestra un selector de tipo para los elementos de `<div>`, así como el HTML correspondiente que selecciona.
 
@@ -14,7 +14,7 @@ div {
 }
 ```
 
-## Selectores de clase
+## 1.2 Selectores de clase
 
 Los selectores de clase nos permiten seleccionar un elemento basado en el valor del atributo __class__ del elemento. Los selectores de clase son un poco más específicos que los selectores de tipo, ya que seleccionan un grupo particular de elementos en lugar de todos los elementos de un tipo.
 
@@ -35,7 +35,7 @@ Ejemplo:
 <p class="awesome">...</p>
 ```
 
-## Selectores de ID
+## 1.3 Selectores de ID
 
 Los selectores de ID son incluso más precisos que los selectores de clase, ya que solo se dirigen a un elemento único a la vez. Así como los selectores de clase usan el valor class de atributo de un elemento como selector, los selectores de ID usan el valor __id__ de atributo de un elemento como selector.
 
