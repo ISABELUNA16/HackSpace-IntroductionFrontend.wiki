@@ -2,11 +2,11 @@
 
 En la primera semana vimos los aspectos básicos de la creación de paginas web con HTML, pero estas se veían un poco tristes, sin color, sin estilo. Ahora vamos a ver como hacer para que nuestras páginas se vean muy bien y sean presentables para nuestro público.
 
-## ¿Qué es CSS? 
+## 1. ¿Qué es CSS? 
 
 CSS (Cascading Style Sheets, que significa 'hojas de estilo en cascada') es un lenguaje utilizado para describir el aspecto y el formato de un sitio web escrito en lenguaje de marcado (como HTML). 
 
-## ¿Por qué usar CSS?
+## 2. ¿Por qué usar CSS?
 
 CSS ayuda a mantener la información de contenido de un documento separado de los detalles de como mostrarlo. Los detalles de como se muestra el documento son conocidos como estilos. Si mantienes los estilos separados del contenido puedes:
 
@@ -14,7 +14,7 @@ CSS ayuda a mantener la información de contenido de un documento separado de lo
 * Hacer el mantenimiento más simple
 * Usar el mismo contenido con diferentes estilos para diferentes propositos.
 
-## Sintaxis de un archivo CSS
+## 3. Sintaxis de un archivo CSS
 
 ### Selectores
 
@@ -64,7 +64,7 @@ La siguiente imagen resumen lo antes descrito:
 <img src="https://learn.shayhowe.com/assets/images/courses/html-css/building-your-first-web-page/css-syntax-outline.png">
 </p>
 
-## ¿Cómo usamos CSS?
+## 4. ¿Cómo usamos CSS?
 
 Ahora vamos a ver como podemos usar CSS con HTML.
 
