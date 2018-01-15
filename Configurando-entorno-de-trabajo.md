@@ -1,6 +1,6 @@
 <h1> Configurando entorno de trabajo </h1>
 
-<h2>3. Editor de código</h2>
+<h2>1. Editor de código</h2>
 
 Existen gran variedad de editores para trabajar y cada uno tiene sus ventajas e inconvenientes, entre ellas tenemos: [SublimeText](https://www.sublimetext.com/) , [BracketsIO](http://brackets.io/), [Atom](https://atom.io/), [Visual Studio Code](https://code.visualstudio.com), [KomodoEdit](https://www.activestate.com/komodo-ide/downloads/edit),  entre otras opciones. 
 
