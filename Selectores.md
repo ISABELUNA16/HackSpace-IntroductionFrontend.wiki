@@ -4,7 +4,7 @@ Los selectores, como se mencionó anteriormente, indican a qué elementos HTML s
 
 ## 1.1 Selectores de Tipo
 
-Los selectores de tipo seleccionan elementos basados en su nombre. Por ejemplo, si deseamos dirigirnos a todos los elementos `<div>` usaríamos un selector de tipo de div. El siguiente código muestra un selector de tipo para los elementos de `<div>`, así como el HTML correspondiente que selecciona.
+Los selectores de tipo o etiqueta seleccionan elementos basados en su nombre. Por ejemplo, si deseamos dirigirnos a todos los elementos `<div>` usaríamos un selector de tipo de div. El siguiente código muestra un selector de tipo para los elementos de `<div>`, así como el HTML correspondiente que selecciona.
 
 Ejemplo:
 
