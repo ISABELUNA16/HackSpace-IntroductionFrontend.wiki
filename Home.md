@@ -8,6 +8,16 @@
 
 Si deseas empezar tu camino ahora, aquí es donde todo comienza! Una introducción práctica a todas las herramientas esenciales que se necesita para construir sitios web reales, ponte cómod@ y empezamos.
 
+## Fechas
+
+* Semana 1 - Domingo 21 de Enero
+* Semana 2 - Domingo 28 de Enero
+* Semana 3 - Domingo 04 de Febrero
+* Entrega Final - Viernes 09 de Febrero
+* (Para las entregas que requieran código usar la plataforma https://codepen.io/ )
+
+
+
 **Semana 1**
 
 + [Conceptos básicos.](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Conceptos-B%C3%A1sicos)
