@@ -4,7 +4,7 @@
 ***
  <p align="center"> <img src="https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/blob/master/img/logo.png"></p>
 
-<h1 style="text-<align:center"> Introducción al desarrollo Frontend</h1>
+<h1 style="text-align:center"> Introducción al desarrollo Frontend</h1>
 
 Si deseas empezar tu camino ahora, aquí es donde todo comienza! Una introducción práctica a todas las herramientas esenciales que se necesita para construir sitios web reales, ponte cómod@ y empezamos.
 
