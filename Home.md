@@ -10,28 +10,27 @@ Si deseas empezar tu camino ahora, aquí es donde todo comienza! Una introducci�
 
 **Semana 1**
 
-+ [Conceptos básicos.][1] 
-+ [Configurando entorno de trabajo.][2]
-+ [Iniciando con HTML][3]
++ [Conceptos básicos.](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Conceptos-B%C3%A1sicos)
++ [Configurando entorno de trabajo.](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Configurando-entorno-de-trabajo)
++ [Iniciando con HTML](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Introducci%C3%B3n)
     * Estructura básica de una web.
     * Etiquetas, atributos y formularios.
-+ [Reto 1.][4]
-
-[1]: sem1_conceptos.md
-[2]: sem1_entorno.md
-[3]: sem1_introduccion.md
-[4]: sem1_reto1.md
+    * Tablas y Formularios
+    * WebStorage y Geolocalización
+    * App File
++ [Reto 1](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Reto-1)
 
 **Semana 2**
 
-+ [Iniciando con CSS][1]
-    * Incluir estilos CSS
-    * Selectores, pseudoclase y pseudoelementos.
-+ [Reto 2.][2]
-
-
-[1]: sem2_introcss.md
-[2]: sem2_reto2.md
++ [Introducción a CSS](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Introducci%C3%B3n-a-CSS)
+    * Sintaxis
+    * ¿Cómo usar CSS?
++ [Selectores](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Selectores)
+    * Selectores de tipo
+    * Selectores de clase
+    * Selectores de id
++ [Modelo de caja](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Modelo-de-Cajas)
++ [Reto 2](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Reto-2)
 
 **Semana 3**
 
