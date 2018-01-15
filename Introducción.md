@@ -4,7 +4,7 @@
 
 HTML (HyperText Markup Language) es el primer lenguaje que una persona debe conocer si desea comenzar a realizar páginas web, no es un lenguaje de programación, sino un lenguaje descriptivo, una serie de etiquetas que el navegador interpretará de una u otra forma para mostrar distintos contenidos por pantalla.
 
-<h3>2.1 Estructura básica</h3>
+<h3>1.1 Estructura básica</h3>
 
 - Digita este cógido en sublime y guárdalo con la extensión .html  *Ejemplo: index.html*
 
