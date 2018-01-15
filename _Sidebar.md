@@ -7,6 +7,6 @@
 * [4. Reto 1](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Reto-1)
 ## Semana 2
 * [1. Introducción a CSS](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Introducci%C3%B3n-a-CSS)
-* [2. Selectores](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Introducci%C3%B3n-a-CSS)
+* [2. Selectores](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Selectores)
 * [3. Modelo de cajas](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Modelo-de-Cajas)
 * [4. Reto 2](https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/wiki/Reto-2)
