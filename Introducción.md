@@ -1,10 +1,10 @@
 <h1> Iniciando con HTML </h1>
-***
-<h2>4. Primeros Pasos</h2>
+
+<h2>1. Primeros Pasos</h2>
 
 HTML (HyperText Markup Language) es el primer lenguaje que una persona debe conocer si desea comenzar a realizar páginas web, no es un lenguaje de programación, sino un lenguaje descriptivo, una serie de etiquetas que el navegador interpretará de una u otra forma para mostrar distintos contenidos por pantalla.
 
-<h3>4.1 Estructura básica</h3>
+<h3>2.1 Estructura básica</h3>
 
 - Digita este cógido en sublime y guárdalo con la extensión .html  *Ejemplo: index.html*
 
@@ -120,7 +120,7 @@ Ejemplo:
     </body> 
 </html> 
 ```
-<h3>4.2 Hipervínculos</h3>
+<h3>1.2 Hipervínculos</h3>
 
 Estos nos permiten cargar otra página en el navegador. 
 - Sintaxis
@@ -158,7 +158,7 @@ Estos nos permiten cargar otra página en el navegador.
 
 <p align="center"> <img src="https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/blob/master/img/links.png"></p>
 
-<h3>4.3 Tablas</h3>
+<h3>1.3 Tablas</h3>
 
 Para la creación de una tabla intervienen una serie de elementos:
 
@@ -196,7 +196,7 @@ La tabla anterior se vería de esta manera:
 
 <p align="center"> <img src="https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/blob/master/img/tabla.png"></p>
 
-<h3>4.4 Formulario</h3>
+<h3>1.4 Formulario</h3>
 Un formulario permite que el visitante al sitio cargue datos y sean enviados al servidor.
 
 Ejemplo:
@@ -228,7 +228,7 @@ El anterior ejemplo se vería de esta manera:
 <p align="center"> <img src="https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/blob/master/img/formulario.png"></p>
 
 
-<h3>4.5 Inputs</h3>
+<h3>1.5 Inputs</h3>
 Para utilizar estos nuevos controles hay que definir el tipo en la propiedad type del control input.
 
 - Email
@@ -250,7 +250,7 @@ Para utilizar estos nuevos controles hay que definir el tipo en la propiedad typ
 <input type="number" id="valor" name="valor" min="1" max="10">
 ```
 
-<h3>4.6 WebStorage</h3>
+<h3>1.6 WebStorage</h3>
 
 El objeto **localStorage** nos permite almacenar datos que serán recordados por el navegador para siempre, es decir no tienen una fecha de caducidad.
 
@@ -316,7 +316,7 @@ Para poder visualizar el anterior ejemplo hemos hecho el uso del Inspector de Go
 <p align="center"> <img src="https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/blob/master/img/localStorage.png"></p>
 
 
-<h3>4.7 Geolocation</h3>
+<h3>1.7 Geolocation</h3>
 
 La geolocalización es una característica de HTML5 que nos permite acceder a ubicación geográfica del usuario del sitio web con una precisión absoluta en el caso que el dispositivo que utilice tenga GPS.
 
@@ -366,7 +366,7 @@ El anterior ejemplo nos pedirá determinar nuestra localización y la mostará e
 <img src="https://github.com/ISABELUNA16/HackSpace-IntroductionFrontend/blob/master/img/location.png">
 </p>
 
-<h3>4.8 App File</h3>
+<h3>1.8 App File</h3>
 
 Otra funcionalidad que tenemos con el HTML5 es el acceso solo de lectura de los archivos que hay en nuestro equipo.
 
