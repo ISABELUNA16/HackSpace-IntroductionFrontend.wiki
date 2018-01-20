@@ -10,10 +10,10 @@ Si deseas empezar tu camino ahora, aquí es donde todo comienza! Una introducci�
 
 ## Fechas
 
-* Semana 1 - Domingo 21 de Enero
-* Semana 2 - Domingo 28 de Enero
-* Semana 3 - Domingo 04 de Febrero
-* Entrega Final - Viernes 09 de Febrero
+* Semana 1 - Domingo 28 de Enero
+* Semana 2 - Domingo 04 de Febrero
+* Semana 3 - Domingo 11 de Febrero
+* Entrega Final - Viernes 16 de Febrero
 * (Para las entregas que requieran código usar la plataforma https://codepen.io/ )
 
 
